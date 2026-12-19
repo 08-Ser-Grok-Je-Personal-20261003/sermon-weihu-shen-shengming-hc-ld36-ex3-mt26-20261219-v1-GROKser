@@ -1,0 +1,151 @@
+<header class="sec">
+  <h1 style="font-size:clamp(1.6rem,1.2rem+2.4vw,2.6rem);margin-bottom:.3em">{{I brain icolor-c}} 速记中心</h1>
+  <p class="lead" style="font-size:1rem">一分钟记忆卡、口诀、十五道填空、十五句总结、十五道金句与七天复习。进度只在这台设备的浏览器里。问99、100、122的填空文字来自语料，其余卡片是作者编写的大意。</p>
+  <div class="chips no-print"><a class="chip gold" href="#h-cards">闪卡</a><a class="chip grace" href="#h-cloze">填空</a><a class="chip water" href="#h-sum15">总结</a><a class="chip creed" href="#h-quotes">金句</a><a class="chip rose" href="#h-spaced">七天复习</a></div>
+</header>
+
+<section class="sec" id="s-minute">
+  <h2 id="h-minute"><span class="num">0</span>一分钟记忆卡</h2>
+  <div class="grid">
+    <div class="card tint-gold rv"><h3>主日36</h3><p>第99问：禁止咒诅、假誓、不必要的誓、静默旁观；正面：敬畏地称呼圣名，认祂、求告祂、以言行荣耀祂。第100问：亵渎是最严重、最激起神忿怒的罪。</p></div>
+    <div class="card tint-water rv"><h3>经文与题目</h3><p>出埃及记3章（何烈山启示圣名）；马太福音26:57–68（该亚法院被控亵渎）。题目：第三条诫命维护神的圣名。</p></div>
+    <div class="card tint-grace rv"><h3>两点与金句</h3><p>识（认识祂名的特权）→护（使用祂名的责任）。金句（大意）：愿人都尊你的名为圣（太6:9）。闭环：何烈山的“我是”→该亚法院的承认→额上的名。</p></div>
+  </div>
+  <div class="mem4 rv">
+    <div class="m1"><span class="n">识</span><b>先识名，后护名</b><span>恩典赐名，感恩护名。</span></div>
+    <div class="m3"><span class="n">荣</span><b>知、认、求、荣</b><span>识名的四字。</span></div>
+    <div class="m2"><span class="n">默</span><b>戒咒、戒假、戒滥、戒默</b><span>护名的四字。</span></div>
+  </div>
+</section>
+
+<section class="sec no-print" id="s-cards">
+  <h2 id="h-cards"><span class="num">1</span>闪卡</h2>
+  <p>点击卡片翻面；点填空显示答案；然后选“记得”“模糊”或“忘了”。</p>
+  <div class="ctrl" role="group" aria-label="选择卡组">
+    <button class="hbtn" data-deck="heads" aria-pressed="true" type="button">两个要点</button>
+    <button class="hbtn" data-deck="texts" aria-pressed="false" type="button">经文大意</button>
+    <button class="hbtn" data-deck="concepts" aria-pressed="false" type="button">概念</button>
+    <button class="hbtn" data-deck="hc36" aria-pressed="false" type="button">问99–100、122填空</button>
+    <button class="hbtn" data-deck="creed" aria-pressed="false" type="button">信经下一句</button>
+    <button class="hbtn" data-deck="all" aria-pressed="false" type="button">全部</button>
+  </div>
+  <div class="bar" aria-hidden="true"><i id="fc-bar"></i></div>
+  <p class="muted small" id="fc-stat" style="font-family:var(--sans);text-align:center"></p>
+  <div class="fc" id="fc" tabindex="0" role="button" aria-label="闪卡，点击翻面"><div class="fc-in">
+    <div class="fc-face fc-front"><span class="k" id="fc-k"></span><div class="q" id="fc-q"></div><span class="muted small" id="fc-box" style="font-family:var(--sans)"></span></div>
+    <div class="fc-face fc-back"><span class="k">答案</span><div id="fc-a"></div></div>
+  </div></div>
+  <div class="ctrl"><button class="btn sm line" data-grade="bad" type="button">✗ 忘了</button><button class="btn sm line" data-grade="hard" type="button">△ 模糊</button><button class="btn sm" data-grade="good" type="button">✓ 记得</button><button class="btn sm line" id="fc-skip" type="button">跳过</button><button class="btn sm line" id="fc-reset" type="button">重置进度</button></div>
+</section>
+
+<section class="sec no-print" id="s-quiz">
+  <h2 id="h-quiz"><span class="num">2</span>讲章小测验</h2>
+  <div class="card quiz" id="quiz-ser"><div class="q-text"></div><div class="q-opts"></div><div class="q-fb" role="status"></div><div class="ctrl"><span class="q-score"></span><button class="btn sm q-next" type="button" hidden>下一题</button></div></div>
+</section>
+<section class="sec no-print" id="s-creedquiz">
+  <h2 id="h-creedquiz"><span class="num">3</span>信经测验</h2>
+  <div class="card quiz" id="quiz-creed">
+    <div class="ctrl" style="justify-content:flex-start"><select aria-label="选择信经"><option value="apostles">使徒信经</option><option value="nicene">尼西亚信经</option><option value="athanasian">亚他那修信经</option></select>
+    <span class="seg" role="group" aria-label="题型"><button type="button" data-kind="next" aria-pressed="true">下一句</button><button type="button" data-kind="order" aria-pressed="false">排顺序</button></span></div>
+    <div class="q-text"></div><div class="q-opts"></div><div class="q-fb" role="status"></div><div class="ctrl"><span class="q-score"></span><button class="btn sm q-next" type="button" hidden>下一题</button></div>
+  </div>
+</section>
+
+<section class="sec" id="s-cloze">
+  <h2 id="h-cloze"><span class="num">4</span>十五道填空</h2>
+  <p>作者编写，不是信条原句。可先填写，再核对；也可点开看答案。</p>
+  <ol class="cloze-list" id="cloze-list">
+    <li data-ans="何烈">神在______山的荆棘火焰中向摩西显现。<input class="cloze-in" type="text" aria-label="第1题答案" autocomplete="off"><button class="btn sm line cloze-check" type="button">核对</button><span class="cloze-fb" role="status"></span><details class="dq"><summary>显示答案</summary><div class="dq-body"><p>何烈</p></div></details></li>
+    <li data-ans="鞋">神对摩西说：把你脚上的______脱下来，因为你所站之地是圣地。<input class="cloze-in" type="text" aria-label="第2题答案" autocomplete="off"><button class="btn sm line cloze-check" type="button">核对</button><span class="cloze-fb" role="status"></span><details class="dq"><summary>显示答案</summary><div class="dq-body"><p>鞋</p></div></details></li>
+    <li data-ans="亚伯拉罕">神说：我是你父亲的神，是______的神、以撒的神、雅各的神。<input class="cloze-in" type="text" aria-label="第3题答案" autocomplete="off"><button class="btn sm line cloze-check" type="button">核对</button><span class="cloze-fb" role="status"></span><details class="dq"><summary>显示答案</summary><div class="dq-body"><p>亚伯拉罕</p></div></details></li>
+    <li data-ans="同在">摩西说“我是什么人”，神回答：我必与你______。<input class="cloze-in" type="text" aria-label="第4题答案" autocomplete="off"><button class="btn sm line cloze-check" type="button">核对</button><span class="cloze-fb" role="status"></span><details class="dq"><summary>显示答案</summary><div class="dq-body"><p>同在</p></div></details></li>
+    <li data-ans="自有永有">神说：我是______的。<input class="cloze-in" type="text" aria-label="第5题答案" autocomplete="off"><button class="btn sm line cloze-check" type="button">核对</button><span class="cloze-fb" role="status"></span><details class="dq"><summary>显示答案</summary><div class="dq-body"><p>自有永有</p></div></details></li>
+    <li data-ans="妄称">第三条诫命：不可______耶和华你神的名。<input class="cloze-in" type="text" aria-label="第6题答案" autocomplete="off"><button class="btn sm line cloze-check" type="button">核对</button><span class="cloze-fb" role="status"></span><details class="dq"><summary>显示答案</summary><div class="dq-body"><p>妄称</p></div></details></li>
+    <li data-ans="假誓">第99问禁止用咒诅、起______或起不必要的誓来亵渎神的名。<input class="cloze-in" type="text" aria-label="第7题答案" autocomplete="off"><button class="btn sm line cloze-check" type="button">核对</button><span class="cloze-fb" role="status"></span><details class="dq"><summary>显示答案</summary><div class="dq-body"><p>假誓</p></div></details></li>
+    <li data-ans="缄默">第99问说，面对这些事不可保持______、袖手旁观。<input class="cloze-in" type="text" aria-label="第8题答案" autocomplete="off"><button class="btn sm line cloze-check" type="button">核对</button><span class="cloze-fb" role="status"></span><details class="dq"><summary>显示答案</summary><div class="dq-body"><p>缄默</p></div></details></li>
+    <li data-ans="认；求告|认,求告|认、求告">第99问正面要求：真正______祂、______祂，并以一切言行荣耀祂的名。<input class="cloze-in" type="text" aria-label="第9题答案" autocomplete="off"><button class="btn sm line cloze-check" type="button">核对</button><span class="cloze-fb" role="status"></span><details class="dq"><summary>显示答案</summary><div class="dq-body"><p>认；求告</p></div></details></li>
+    <li data-ans="亵渎">第100问说，没有什么罪比______神的名更严重。<input class="cloze-in" type="text" aria-label="第10题答案" autocomplete="off"><button class="btn sm line cloze-check" type="button">核对</button><span class="cloze-fb" role="status"></span><details class="dq"><summary>显示答案</summary><div class="dq-body"><p>亵渎</p></div></details></li>
+    <li data-ans="永生神">大祭司说：我指着______叫你起誓。<input class="cloze-in" type="text" aria-label="第11题答案" autocomplete="off"><button class="btn sm line cloze-check" type="button">核对</button><span class="cloze-fb" role="status"></span><details class="dq"><summary>显示答案</summary><div class="dq-body"><p>永生神</p></div></details></li>
+    <li data-ans="僭妄|亵渎|僭妄／亵渎|僭妄/亵渎">耶稣回答后，大祭司说祂说了______的话。<input class="cloze-in" type="text" aria-label="第12题答案" autocomplete="off"><button class="btn sm line cloze-check" type="button">核对</button><span class="cloze-fb" role="status"></span><details class="dq"><summary>显示答案</summary><div class="dq-body"><p>僭妄／亵渎</p></div></details></li>
+    <li data-ans="起誓">彼得在院子里______不认得耶稣。<input class="cloze-in" type="text" aria-label="第13题答案" autocomplete="off"><button class="btn sm line cloze-check" type="button">核对</button><span class="cloze-fb" role="status"></span><details class="dq"><summary>显示答案</summary><div class="dq-body"><p>起誓</p></div></details></li>
+    <li data-ans="圣">主祷文第一祈求：愿人都尊你的名为______。<input class="cloze-in" type="text" aria-label="第14题答案" autocomplete="off"><button class="btn sm line cloze-check" type="button">核对</button><span class="cloze-fb" role="status"></span><details class="dq"><summary>显示答案</summary><div class="dq-body"><p>圣</p></div></details></li>
+    <li data-ans="额">启示录说，祂的名字必写在他们______上。<input class="cloze-in" type="text" aria-label="第15题答案" autocomplete="off"><button class="btn sm line cloze-check" type="button">核对</button><span class="cloze-fb" role="status"></span><details class="dq"><summary>显示答案</summary><div class="dq-body"><p>额</p></div></details></li>
+  </ol>
+</section>
+
+<section class="sec" id="s-sum15">
+  <h2 id="h-sum15"><span class="num">5</span>十五条总结</h2>
+  <ol>
+    <li><b>第三诫在感恩中</b>：尊名是被赎之人的回应。</li>
+    <li><b>神先赐名</b>：认识神的名是恩典的特权。</li>
+    <li><b>敬畏是起点</b>：脱鞋、蒙脸。</li>
+    <li><b>神的名显明神自己</b>：自有、守约、同在。</li>
+    <li><b>认、求、荣</b>：第三诫的正面三动词。</li>
+    <li><b>妄称就是把圣名放在虚空里</b>。</li>
+    <li><b>四戒</b>：咒、假、滥、默。</li>
+    <li><b>沉默的同谋</b>：不拦阻也有份。</li>
+    <li><b>亵渎的严重</b>：直接攻击神的荣耀。</li>
+    <li><b>利24的界限</b>：旧约神权刑罚，不是今日教会模式。</li>
+    <li><b>基督的见证</b>：在起誓下承认真理。</li>
+    <li><b>罪名的翻转</b>：最尊父名的儿子被控亵渎。</li>
+    <li><b>代赎</b>：基督承担咒诅，我们得释放。</li>
+    <li><b>彼得的恢复</b>：跌倒者有盼望。</li>
+    <li><b>愿人都尊你的名为圣</b>：第三诫的祷告。</li>
+  </ol>
+</section>
+
+<section class="sec" id="s-quotes">
+  <h2 id="h-quotes"><span class="num">6</span>十五道核心总结金句</h2>
+  <p class="small muted">作者编写，不是信条原句。</p>
+  <ol>
+    <li>神先说出祂的名，我们才学会尊祂的名为圣。</li>
+    <li>认识神的名，是恩典赐下的特权。</li>
+    <li>脱下鞋，因为这是圣地。</li>
+    <li>神的名就是祂的同在：“我必与你同在。”</li>
+    <li>认祂、求告祂、荣耀祂。</li>
+    <li>不可把圣名举起来放在虚空里。</li>
+    <li>沉默也可能成为同谋。</li>
+    <li>亵渎神的名，是轻看神自己。</li>
+    <li>旧约的石头，指向罪的严重，不是教会的刀剑。</li>
+    <li>在该亚法面前，耶稣为真理作了美好的见证。</li>
+    <li>被控亵渎的，正是最尊崇父名的儿子。</li>
+    <li>祂承担罪名，我们得着释放。</li>
+    <li>彼得跌倒，主仍恢复。</li>
+    <li>或说话或行事，都奉主耶稣的名。</li>
+    <li>愿人都尊你的名为圣。</li>
+  </ol>
+</section>
+
+<section class="sec no-print" id="s-spaced">
+  <h2 id="h-spaced"><span class="num">7</span>七天复习</h2>
+  <p>供自己采用，不是已经设好的提醒。</p>
+  <div class="tbl-wrap min2 rv"><table>
+   <thead><tr><th>时间</th><th>内容</th></tr></thead><tbody>
+   <tr><td>第1天</td><td>读出3:1–12，思想神主动显现；背“识、护”。</td></tr>
+   <tr><td>第2天</td><td>读出3:13–22，默想神的名。</td></tr>
+   <tr><td>第3天</td><td>读第99–100问原文块，圈出禁止与正面要求。</td></tr>
+   <tr><td>第4天</td><td>读太26:57–68，对照出3章。</td></tr>
+   <tr><td>第5天</td><td>读太26:69–75与约21:15–17，思想彼得的恢复。</td></tr>
+   <tr><td>第6天</td><td>读第101–102问与第122问，理解合法起誓与主祷文第一祈求。</td></tr>
+   <tr><td>主日前</td><td>做15道填空，复述两点与四条闭环。</td></tr>
+  </tbody></table></div>
+</section>
+
+<section class="sec" id="s-print">
+  <h2 id="h-print" class="no-print"><span class="num">8</span>一页可打印摘要</h2>
+  <p class="no-print"><button class="btn" type="button" data-print>{{I print}} 打印 / 存为 PDF</button></p>
+  <div class="print-sheet">
+    <h3>维护神的圣名 · 出3 · 太26:57–68 · 主日36</h3>
+    <p><b>一句</b>：神先赐名，我们才尊名。基督承担亵渎的罪名，使我们在感恩中护卫圣名。</p>
+    <table><thead><tr><th>要点</th><th>一个词</th><th>钩子</th></tr></thead><tbody>
+      <tr><td>认识祂名的特权</td><td>识</td><td>出3:4–15大意</td></tr>
+      <tr><td>使用祂名的责任</td><td>护</td><td>太26:57–68大意</td></tr>
+    </tbody></table>
+    <p><b>口诀</b>：先识名，后护名；恩典赐名，感恩护名。知、认、求、荣。戒咒、戒假、戒滥、戒默。利24死刑不是今天教会的模式。</p>
+    {{HC 99}}
+    <p class="muted small">框内引文来自 ccifellowship.org 语料。经文请对照圣经。威斯敏斯特标准不在本页逐字引用。</p>
+  </div>
+</section>
+{{DATA creeds}}
+{{DATA hc36}}
+<script type="application/json" id="cards-data">{"heads":[{"tag":"口诀","q":"两个字？","a":"识、护。先识名，后护名；恩典赐名，感恩护名。"},{"tag":"识","q":"第一点？","a":"认识祂名的特权。神在何烈山主动启示“我是”。"},{"tag":"护","q":"第二点？","a":"使用祂名的责任。戒咒、戒假、戒滥、戒默。基督承担亵渎的罪名。"},{"tag":"一句","q":"一句话？","a":"神先赐名，我们才尊名。基督承担罪名，我们在感恩中护卫圣名。"},{"tag":"护栏","q":"利24死刑？","a":"旧约神权政体的民事刑罚，不是今日教会的模式。"}],"texts":[{"q":"出3:1–6 大意？","a":"摩西在何烈山看见荆棘被火烧着却没有烧毁。神呼叫他，吩咐脱鞋，并宣告自己是亚伯拉罕、以撒、雅各的神。"},{"q":"出3:13–15 大意？","a":"神说我是自有永有的，又宣告耶和华是祂永远的名，直到万代。"},{"q":"太26:63–64 大意？","a":"大祭司指着永生神叫耶稣起誓。耶稣说你说的是，并宣告人子坐在权能者右边、驾云降临。"},{"q":"太26:69–74 大意？","a":"彼得在院子里不认主，后来起誓不认得那个人。"},{"q":"启22:4 大意？","a":"祂的名字必写在他们额上。"}],"concepts":[{"q":"主日36问哪一条诫？","a":"第三条：要用敬畏的心对待神的名。"},{"q":"第三诫禁止一切誓言吗？","a":"不。主日37肯定合法起誓。第三诫禁止假誓与轻率的誓。"},{"q":"静默旁观为何有份？","a":"第99问说不可默不作声、置身事外。劝阻要凭爱心、智慧、温柔。"},{"q":"出埃及年代？","a":"早期说约主前1446年，晚期说约主前13世纪，并列。"},{"q":"公会夜审？","a":"后来的《密西拿》规定死刑案不在夜间审判；与主后30年代的关系有讨论，讲章不定论违法审判。"},{"q":"威斯敏斯特在本站怎样出现？","a":"只以标明的摘要出现：小要理第53–56问、大要理第111–114问、信仰告白第21–22章。"}],"quiz":[{"q":"本讲对应哪一主日？","opts":["主日34","主日35","主日36","主日37"],"a":2,"why":"主日36是问99–100。主日37讲合法起誓。"},{"q":"口诀两个字？","opts":["造、夺","识、护","信、望","罪、恩"],"a":1,"why":"先识名，后护名。"},{"q":"神在哪座山向摩西显现？","opts":["锡安","何烈","迦密","橄榄"],"a":1,"why":"出3:1大意：神的山，就是何烈山。"},{"q":"第99问没有禁止哪一项？","opts":["咒诅","假誓","合法起誓本身","静默旁观"],"a":2,"why":"合法起誓在主日37说明。"},{"q":"利24死刑今天？","opts":["教会可以执行","不是今天教会的模式","只用于小组","可以私刑"],"a":1,"why":"那是旧约神权政体。"},{"q":"耶稣在该亚法面前？","opts":["否认自己是基督","承认真理","逃走","咒诅公会"],"a":1,"why":"太26:64大意：你说的是。"},{"q":"彼得后来怎样？","opts":["永远被弃绝","被复活的主恢复","成为大祭司","离开教会"],"a":1,"why":"约21:15–17大意。"},{"q":"出埃及年代？","opts":["定于前1446","定于前1260","约前15或13世纪，两说并列","经文写了公元年"],"a":2,"why":"讲台不说死某一年。"}]}</script>
